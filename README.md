@@ -92,7 +92,7 @@ theorem sum_consecutive_pow_ne_two_pow
 需要 [elan](https://github.com/leanprover/elan)（Lean 的版本管理工具）。
 
 ```bash
-git clone <這個 repo 的網址>
+git clone https://github.com/IanChen-adi/mo348186.git
 cd mo348186
 lake exe cache get   # 下載預先編譯的 Mathlib，約 5 GB
 lake build
